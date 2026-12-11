@@ -1,0 +1,9 @@
+{
+  "job": "ADULT-FEMALE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Registered female whole-body somatic envelope including head, hands and feet, skeletal and muscular internal systems, bilateral lungs and mediastinal heart, abdominopelvic viscera and female reproductive organ assembly, and continuous craniospinal axis.",
+  "openScope": "Adult female regional and systemic teaching geometry in a common metric body chart. Inline native tissue keeps craniospinal, pulmonary, cardiac, abdominal, uterine, bladder and anorectal occupancy. Separately authored site-fit and byte-identical retained anatomical leaves provide the detailed internal scene. Cuts identify registered teaching interfaces for occupied compartments. System registration uses measured geometry, not an individual physiological contact simulation. Peripheral nerve routing, perfusion, respiratory motion, global contact mechanics, clinical validation, privacy and population-specific fit remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave80\\adult-female-integrated-body-r2"
+}

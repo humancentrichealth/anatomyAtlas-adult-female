@@ -1,0 +1,2033 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "wave": 80,
+  "job": "ADULT-FEMALE",
+  "producer": "w80-p1-adult-female-integrated-body",
+  "assetId": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2",
+  "scope": "Registered female whole-body somatic envelope including head, hands and feet, skeletal and muscular internal systems, bilateral lungs and mediastinal heart, abdominopelvic viscera and female reproductive organ assembly, and continuous craniospinal axis.",
+  "openScope": "Adult female regional and systemic teaching geometry in a common metric body chart. Inline native tissue keeps craniospinal, pulmonary, cardiac, abdominal, uterine, bladder and anorectal occupancy. Separately authored site-fit and byte-identical retained anatomical leaves provide the detailed internal scene. Cuts identify registered teaching interfaces for occupied compartments. System registration uses measured geometry, not an individual physiological contact simulation. Peripheral nerve routing, perfusion, respiratory motion, global contact mechanics, clinical validation, privacy and population-specific fit remain open.",
+  "candidateRun": "canonical-occupied",
+  "packageRoot": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2",
+  "candidateMember": "outputs/adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.10d",
+  "selection": {
+    "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/selection.json",
+    "sha256": "caef207e91ca0c9bcca7f746b7069c9dddf4f6d176c685b1839ae4c87e20c1b6",
+    "bytes": 7303
+  },
+  "hmc": {
+    "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.hmc",
+    "sha256": "a2aba7dfb0c717728cbd70a64ffbdb99e45d105431a088f0941fa88b84132243",
+    "bytes": 312492127
+  },
+  "nativeLeaf": {
+    "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.10d",
+    "sha256": "a14ff0a4153a3d148abf175143063cd3c861f786b7e238925f14d83bdf8237d7",
+    "bytes": 836224
+  },
+  "strictHmc": {
+    "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/strict/adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.hmc",
+    "sha256": "a2aba7dfb0c717728cbd70a64ffbdb99e45d105431a088f0941fa88b84132243",
+    "bytes": 312492127
+  },
+  "reopenMatch": true,
+  "sections": {
+    "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "cranial": {
+      "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+      "license": "CC BY-NC-ND 4.0",
+      "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "targetIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#female-craniospinal-meningeal-neural-cavity",
+      "mode": "occupied-interface",
+      "compartmentOccupancy": "tissue-occupied-dissection-interface",
+      "planeABCD": [
+        0,
+        1,
+        0,
+        -1.56227
+      ],
+      "member": "outputs/sections/cranial-dissection.json",
+      "intactTissueSection": "outputs/sections/cranial-intact.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#brainstem-cord-and-cerebral-occupancy-registered-tissue",
+      "anatomicalOccupant": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#brainstem-cord-and-cerebral-occupancy",
+      "qualifiedIntactTissueTriangles": 4802,
+      "trueRemovedOccupantCentroidCount": 4522,
+      "genuineLumenTriangles": 4522,
+      "rawNativeLumenTriangles": 8900,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 4378,
+      "tissueTriangles": 3994,
+      "radialDepth": [
+        0,
+        0.7600676052817472
+      ],
+      "physicalContourMm2": 10857.77722709115,
+      "originalOccupantAreaMm2": 5776.3162539517,
+      "boundaryComparison": "Exact f32 emitted centroid in the same-coordinate original occupant and physical dissection contour. Existing clearance and raster fringes are excluded and separately measured.",
+      "sourceSha256": "962fbc29c803c340e7d7516ba2af5656b63a67f300c0ddc488bee2418c7305b3",
+      "intactTissueSourceSha256": "b6ed5a67e33d2e61ca7d81a45674f8b6268da205891c942d5a753ef60c922940",
+      "dissection": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/cranial/export/dissection.10d",
+        "sha256": "962fbc29c803c340e7d7516ba2af5656b63a67f300c0ddc488bee2418c7305b3",
+        "bytes": 233728
+      },
+      "intact": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/cranial/export/intact.10d",
+        "sha256": "b6ed5a67e33d2e61ca7d81a45674f8b6268da205891c942d5a753ef60c922940",
+        "bytes": 244928
+      },
+      "occupant": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/cranial/export/occupant.10d",
+        "sha256": "b46e227b8bfa93ce107ca07ffb5859cf5252dd0ff37e68203c8cb08ef75407d6",
+        "bytes": 15872
+      },
+      "field": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/cranial/export/dissection.sdfb",
+        "sha256": "1cff2d3c547a2c871bb66767b504315aef35b7ca4bd02371f294c9fe50fe7d63",
+        "bytes": 207424
+      },
+      "intactField": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/cranial/export/intact.sdfb",
+        "sha256": "9184adeb304f3dfa93f03a7cfa0c352b000b80411d99b603ece3ac819e95d260",
+        "bytes": 212032
+      },
+      "dissectionDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/sections-axial-registration/export/cranial-dissection.json",
+        "sha256": "fcf3f84c8976b872dc2564d4c4b056aee8d9ab43a14964bbee376905c5a09dae",
+        "bytes": 1424
+      },
+      "intactDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/sections-axial-registration/export/cranial-intact.json",
+        "sha256": "be4af2d6bb987f3007d7661dc67e62812408f4b2e08833cc45aeaefc5d128c69",
+        "bytes": 1464
+      },
+      "wholeNativeAnchorSource": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/whole/raw/export/somatic-native.10d",
+        "sha256": "5c18679ef872fa8d4ea8ab77449c062d642dbbae0317ce6f3866c9bdadd17f56",
+        "bytes": 636928
+      },
+      "nativeOccupancyInterpretation": "tissue-occupied-dissection-interface",
+      "registeredInnerBoundaryCapTriangles": 8895,
+      "excludedNativeBoundaryTriangles": 5,
+      "preexistingClearanceTriangles": 4373
+    },
+    "left-pleural": {
+      "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+      "license": "CC BY-NC-ND 4.0",
+      "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "targetIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#female-thoracic-pleuropericardial-visceral-cavity",
+      "mode": "occupied-interface",
+      "compartmentOccupancy": "tissue-occupied-dissection-interface",
+      "planeABCD": [
+        0,
+        1,
+        0,
+        -1.24937
+      ],
+      "member": "outputs/sections/left-pleural-dissection.json",
+      "intactTissueSection": "outputs/sections/left-pleural-intact.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#left-pulmonary-occupancy-registered-tissue",
+      "anatomicalOccupant": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#left-pulmonary-occupancy",
+      "qualifiedIntactTissueTriangles": 5788,
+      "trueRemovedOccupantCentroidCount": 5473,
+      "genuineLumenTriangles": 5473,
+      "rawNativeLumenTriangles": 9292,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 3819,
+      "tissueTriangles": 3928,
+      "radialDepth": [
+        0,
+        0.7900883130014713
+      ],
+      "physicalContourMm2": 8042.440858902501,
+      "originalOccupantAreaMm2": 4955.7221214295505,
+      "boundaryComparison": "Exact f32 emitted centroid in the same-coordinate original occupant and physical dissection contour. Existing clearance and raster fringes are excluded and separately measured.",
+      "sourceSha256": "d48bcdbfced91c86138704b4912b7bae58766a4413eea420f7a4c0121432782d",
+      "intactTissueSourceSha256": "8fe9f92842ec078e9b0e28064465cbb2f2b9a6101fd7561d7c14864829d3245f",
+      "dissection": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/left-pleural/export/dissection.10d",
+        "sha256": "d48bcdbfced91c86138704b4912b7bae58766a4413eea420f7a4c0121432782d",
+        "bytes": 265216
+      },
+      "intact": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/left-pleural/export/intact.10d",
+        "sha256": "8fe9f92842ec078e9b0e28064465cbb2f2b9a6101fd7561d7c14864829d3245f",
+        "bytes": 271744
+      },
+      "occupant": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/left-pleural/export/occupant.10d",
+        "sha256": "4ca3dbfd809446d868f10c0977305505cfdf7ad9650e592f5afa8fbe995b4031",
+        "bytes": 15808
+      },
+      "field": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/left-pleural/export/dissection.sdfb",
+        "sha256": "f9c4a06c83b26363184db0b92a13cfa4f43b94af273c2530df17319ca6ff0073",
+        "bytes": 237376
+      },
+      "intactField": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/left-pleural/export/intact.sdfb",
+        "sha256": "e423e53b6a12e52569b5bc47766a389bc53e80e2ce5ab9d331e3f2edd5db8e8c",
+        "bytes": 237376
+      },
+      "dissectionDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/sections-axial-registration/export/left-pleural-dissection.json",
+        "sha256": "cef1de7e034476382ab47741faaee2a7a2a9711d68c6a6c64a1e1340eefb6e59",
+        "bytes": 1430
+      },
+      "intactDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/sections-axial-registration/export/left-pleural-intact.json",
+        "sha256": "764ceb691e3094f4434870b34b790bad93f308ae1e42cbc5ab715940cb32f231",
+        "bytes": 1444
+      },
+      "wholeNativeAnchorSource": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/whole/raw/export/somatic-native.10d",
+        "sha256": "5c18679ef872fa8d4ea8ab77449c062d642dbbae0317ce6f3866c9bdadd17f56",
+        "bytes": 636928
+      },
+      "nativeOccupancyInterpretation": "tissue-occupied-dissection-interface",
+      "registeredInnerBoundaryCapTriangles": 9290,
+      "excludedNativeBoundaryTriangles": 2,
+      "preexistingClearanceTriangles": 3817
+    },
+    "right-pleural": {
+      "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+      "license": "CC BY-NC-ND 4.0",
+      "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "targetIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#female-thoracic-pleuropericardial-visceral-cavity",
+      "mode": "occupied-interface",
+      "compartmentOccupancy": "tissue-occupied-dissection-interface",
+      "planeABCD": [
+        0,
+        1,
+        0,
+        -1.24937
+      ],
+      "member": "outputs/sections/right-pleural-dissection.json",
+      "intactTissueSection": "outputs/sections/right-pleural-intact.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#right-pulmonary-occupancy-registered-tissue",
+      "anatomicalOccupant": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#right-pulmonary-occupancy",
+      "qualifiedIntactTissueTriangles": 5788,
+      "trueRemovedOccupantCentroidCount": 5473,
+      "genuineLumenTriangles": 5473,
+      "rawNativeLumenTriangles": 9292,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 3819,
+      "tissueTriangles": 3928,
+      "radialDepth": [
+        0,
+        0.7900885036195652
+      ],
+      "physicalContourMm2": 8042.44085890995,
+      "originalOccupantAreaMm2": 4955.7295254599,
+      "boundaryComparison": "Exact f32 emitted centroid in the same-coordinate original occupant and physical dissection contour. Existing clearance and raster fringes are excluded and separately measured.",
+      "sourceSha256": "f3435f7cbd8f810acb2e12467baf90a1ef870a0882d58a119b1ee3ca03de9a1f",
+      "intactTissueSourceSha256": "c32253c7885809e5e57b697cbd7a5bd07501575c8803ab3b2d7816bf506431dc",
+      "dissection": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/right-pleural/export/dissection.10d",
+        "sha256": "f3435f7cbd8f810acb2e12467baf90a1ef870a0882d58a119b1ee3ca03de9a1f",
+        "bytes": 265216
+      },
+      "intact": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/right-pleural/export/intact.10d",
+        "sha256": "c32253c7885809e5e57b697cbd7a5bd07501575c8803ab3b2d7816bf506431dc",
+        "bytes": 271744
+      },
+      "occupant": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/right-pleural/export/occupant.10d",
+        "sha256": "777d9890c11fe586a55ded20ec8dbe41ace1dd331e83652f995e0a5b1316856c",
+        "bytes": 15808
+      },
+      "field": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/right-pleural/export/dissection.sdfb",
+        "sha256": "ab218e1dd088febd8f3df176b332a03a81c370dc45797f0d48bc5dd053c1c652",
+        "bytes": 237376
+      },
+      "intactField": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/right-pleural/export/intact.sdfb",
+        "sha256": "f6e90a2aa71f24e792701e38cd219b40704bc678bfffd8996cf29f7c48a426a0",
+        "bytes": 237376
+      },
+      "dissectionDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/sections-axial-registration/export/right-pleural-dissection.json",
+        "sha256": "68b4f8b55fc36bc8e0142491e02c3e04ad435a806058184f0694078b51fb31de",
+        "bytes": 1430
+      },
+      "intactDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/sections-axial-registration/export/right-pleural-intact.json",
+        "sha256": "ec10e34c2f1913d9868cc54b69996eb0093dfdb52c98db8f0ac949141004f597",
+        "bytes": 1446
+      },
+      "wholeNativeAnchorSource": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/whole/raw/export/somatic-native.10d",
+        "sha256": "5c18679ef872fa8d4ea8ab77449c062d642dbbae0317ce6f3866c9bdadd17f56",
+        "bytes": 636928
+      },
+      "nativeOccupancyInterpretation": "tissue-occupied-dissection-interface",
+      "registeredInnerBoundaryCapTriangles": 9290,
+      "excludedNativeBoundaryTriangles": 2,
+      "preexistingClearanceTriangles": 3817
+    },
+    "pericardial": {
+      "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+      "license": "CC BY-NC-ND 4.0",
+      "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "targetIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#female-thoracic-pleuropericardial-visceral-cavity",
+      "mode": "occupied-interface",
+      "compartmentOccupancy": "tissue-occupied-dissection-interface",
+      "planeABCD": [
+        0,
+        0,
+        1,
+        -0.03037
+      ],
+      "member": "outputs/sections/pericardial-dissection.json",
+      "intactTissueSection": "outputs/sections/pericardial-intact.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#cardiac-occupancy-registered-tissue",
+      "anatomicalOccupant": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#cardiac-occupancy",
+      "qualifiedIntactTissueTriangles": 5810,
+      "trueRemovedOccupantCentroidCount": 5507,
+      "genuineLumenTriangles": 5507,
+      "rawNativeLumenTriangles": 8272,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 2765,
+      "tissueTriangles": 4094,
+      "radialDepth": [
+        0,
+        0.9640503701676473
+      ],
+      "physicalContourMm2": 7455.94577982985,
+      "originalOccupantAreaMm2": 5231.8092775334,
+      "boundaryComparison": "Exact f32 emitted centroid in the same-coordinate original occupant and physical dissection contour. Existing clearance and raster fringes are excluded and separately measured.",
+      "sourceSha256": "633c60d626294f84a27c3759cb285dc96e89747f57cc97aad55f1eb74dfd0688",
+      "intactTissueSourceSha256": "2406e1c8d50fcd263c69b8d4729b90cbfd1b4aa8daf9781d4166e08f59f4d396",
+      "dissection": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/pericardial/export/dissection.10d",
+        "sha256": "633c60d626294f84a27c3759cb285dc96e89747f57cc97aad55f1eb74dfd0688",
+        "bytes": 262016
+      },
+      "intact": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/pericardial/export/intact.10d",
+        "sha256": "2406e1c8d50fcd263c69b8d4729b90cbfd1b4aa8daf9781d4166e08f59f4d396",
+        "bytes": 266304
+      },
+      "occupant": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/pericardial/export/occupant.10d",
+        "sha256": "396ee34a95dff21e3496bfb9be565d326d948a7f895f1fe99148c41cf6731cc2",
+        "bytes": 13632
+      },
+      "field": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/pericardial/export/dissection.sdfb",
+        "sha256": "df7e6583c6c6244ebbd09f17917f777c4bdf6f21bd8ad77aa6d9392981dcde1c",
+        "bytes": 238528
+      },
+      "intactField": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/pericardial/export/intact.sdfb",
+        "sha256": "34c57323aba486b7a3a9e4d5887903fc1b8fab767f9f200c8d6fdad9b2348e73",
+        "bytes": 238528
+      },
+      "dissectionDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/sections-axial-registration/export/pericardial-dissection.json",
+        "sha256": "fc1a66e6b3ee97b9f507ad86fc561ae9894a0a23fb3672d1bddcd3fc57491291",
+        "bytes": 1430
+      },
+      "intactDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/sections-axial-registration/export/pericardial-intact.json",
+        "sha256": "61d1a2a1a8d83eda82b00616e167d651ffaaebe31d728bbba38095301cda8c41",
+        "bytes": 1429
+      },
+      "wholeNativeAnchorSource": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/whole/raw/export/somatic-native.10d",
+        "sha256": "5c18679ef872fa8d4ea8ab77449c062d642dbbae0317ce6f3866c9bdadd17f56",
+        "bytes": 636928
+      },
+      "nativeOccupancyInterpretation": "tissue-occupied-dissection-interface",
+      "registeredInnerBoundaryCapTriangles": 8263,
+      "excludedNativeBoundaryTriangles": 9,
+      "preexistingClearanceTriangles": 2756
+    },
+    "gynecoid": {
+      "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+      "license": "CC BY-NC-ND 4.0",
+      "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "targetIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#female-abdominopelvic-peritoneal-gynecoid-cavity",
+      "mode": "occupied-interface",
+      "compartmentOccupancy": "tissue-occupied-dissection-interface",
+      "planeABCD": [
+        0,
+        1,
+        0,
+        -0.91537
+      ],
+      "member": "outputs/sections/gynecoid-dissection.json",
+      "intactTissueSection": "outputs/sections/gynecoid-intact.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#uterine-occupancy-registered-tissue",
+      "anatomicalOccupant": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#uterine-occupancy",
+      "qualifiedIntactTissueTriangles": 694,
+      "trueRemovedOccupantCentroidCount": 590,
+      "genuineLumenTriangles": 590,
+      "rawNativeLumenTriangles": 7980,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 7390,
+      "tissueTriangles": 3156,
+      "radialDepth": [
+        0,
+        0.4053515073140884
+      ],
+      "physicalContourMm2": 9889.3930262837,
+      "originalOccupantAreaMm2": 768.6032565978,
+      "boundaryComparison": "Exact f32 emitted centroid in the same-coordinate original occupant and physical dissection contour. Existing clearance and raster fringes are excluded and separately measured.",
+      "sourceSha256": "9d8cc51c52c53633cd288519ff69f6191e1e6a756365584561065f118246fed2",
+      "intactTissueSourceSha256": "5af62a39b96ca5513816453a5caa38de0c9c0da55d9fbd5b54820b3b92eecc05",
+      "dissection": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/gynecoid/export/dissection.10d",
+        "sha256": "9d8cc51c52c53633cd288519ff69f6191e1e6a756365584561065f118246fed2",
+        "bytes": 238144
+      },
+      "intact": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/gynecoid/export/intact.10d",
+        "sha256": "5af62a39b96ca5513816453a5caa38de0c9c0da55d9fbd5b54820b3b92eecc05",
+        "bytes": 245440
+      },
+      "occupant": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/gynecoid/export/occupant.10d",
+        "sha256": "46cc52d6cc3d47a9e8a9c2edafdadabd0a0bce8c2ffa2b5db2192c645b176c21",
+        "bytes": 17536
+      },
+      "field": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/gynecoid/export/dissection.sdfb",
+        "sha256": "7ded9cceed6cb579ed240387364bead8a4d95f87a56d8d8bc5ea2524ff46135b",
+        "bytes": 218944
+      },
+      "intactField": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/gynecoid/export/intact.sdfb",
+        "sha256": "576d5c9bf26a3b58d4155b4445452474e5a6c485780ef662d21898f3273763f8",
+        "bytes": 221248
+      },
+      "dissectionDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/sections-axial-registration/export/gynecoid-dissection.json",
+        "sha256": "5b2b36f8ffd840c7c1c9a7a73c0ab6501855363f7a0a8e789be218b728ed6d5f",
+        "bytes": 1428
+      },
+      "intactDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/sections-axial-registration/export/gynecoid-intact.json",
+        "sha256": "1a0cfd1886dca9c39841f31ba081c0cf4d0ae61ebd6f977daa3eef894e63316d",
+        "bytes": 1429
+      },
+      "wholeNativeAnchorSource": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/whole/raw/export/somatic-native.10d",
+        "sha256": "5c18679ef872fa8d4ea8ab77449c062d642dbbae0317ce6f3866c9bdadd17f56",
+        "bytes": 636928
+      },
+      "nativeOccupancyInterpretation": "tissue-occupied-dissection-interface",
+      "registeredInnerBoundaryCapTriangles": 7980,
+      "excludedNativeBoundaryTriangles": 0,
+      "preexistingClearanceTriangles": 7390
+    },
+    "peritoneal": {
+      "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+      "license": "CC BY-NC-ND 4.0",
+      "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "targetIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#female-abdominopelvic-peritoneal-gynecoid-cavity",
+      "mode": "occupied-interface",
+      "compartmentOccupancy": "tissue-occupied-dissection-interface",
+      "planeABCD": [
+        0,
+        1,
+        0,
+        -1.06131
+      ],
+      "member": "outputs/sections/peritoneal-dissection.json",
+      "intactTissueSection": "outputs/sections/peritoneal-intact.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#abdominal-visceral-occupancy-registered-tissue",
+      "anatomicalOccupant": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#abdominal-visceral-occupancy",
+      "qualifiedIntactTissueTriangles": 3920,
+      "trueRemovedOccupantCentroidCount": 3740,
+      "genuineLumenTriangles": 3740,
+      "rawNativeLumenTriangles": 7310,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 3570,
+      "tissueTriangles": 3234,
+      "radialDepth": [
+        0,
+        0.7500599262238496
+      ],
+      "physicalContourMm2": 12768.67657410795,
+      "originalOccupantAreaMm2": 6895.1659921707505,
+      "boundaryComparison": "Exact f32 emitted centroid in the same-coordinate original occupant and physical dissection contour. Existing clearance and raster fringes are excluded and separately measured.",
+      "sourceSha256": "84d26f072454a9e654d28ea45925dcfbd4642c39a93fac208765c9017886aef2",
+      "intactTissueSourceSha256": "0bc2b8d02a35a3e866965228e7c914267a66b88dcd5f6d659d9ef3e97851e998",
+      "dissection": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/peritoneal/export/dissection.10d",
+        "sha256": "84d26f072454a9e654d28ea45925dcfbd4642c39a93fac208765c9017886aef2",
+        "bytes": 268928
+      },
+      "intact": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/peritoneal/export/intact.10d",
+        "sha256": "0bc2b8d02a35a3e866965228e7c914267a66b88dcd5f6d659d9ef3e97851e998",
+        "bytes": 284672
+      },
+      "occupant": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/peritoneal/export/occupant.10d",
+        "sha256": "8b1df3dfda733f631d652b65a73e958930091ed3b2873079fb82614e3646c150",
+        "bytes": 15808
+      },
+      "field": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/peritoneal/export/dissection.sdfb",
+        "sha256": "12714de64514a84d1a49550c8408adb00e4040511a91d14e3f6b6d0d6d1e4767",
+        "bytes": 239680
+      },
+      "intactField": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/regional/peritoneal/export/intact.sdfb",
+        "sha256": "aa2126c02feb3261bbd4f62c69f6db7f0f21b644ffc37e546e5fd2a04b3d9774",
+        "bytes": 248896
+      },
+      "dissectionDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/sections-axial-registration/export/peritoneal-dissection.json",
+        "sha256": "b99a97d077fddbaddc42ffdd74134eed1b3e38d3914240dc2b170f6c335dd3f3",
+        "bytes": 1428
+      },
+      "intactDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/sections-axial-registration/export/peritoneal-intact.json",
+        "sha256": "361d6f2bded158598624c7a3f701d23e89526c073b9bf6da9d80ed820c51a67e",
+        "bytes": 1451
+      },
+      "wholeNativeAnchorSource": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/whole/raw/export/somatic-native.10d",
+        "sha256": "5c18679ef872fa8d4ea8ab77449c062d642dbbae0317ce6f3866c9bdadd17f56",
+        "bytes": 636928
+      },
+      "nativeOccupancyInterpretation": "tissue-occupied-dissection-interface",
+      "registeredInnerBoundaryCapTriangles": 7174,
+      "excludedNativeBoundaryTriangles": 136,
+      "preexistingClearanceTriangles": 3434
+    }
+  },
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#female-craniospinal-meningeal-neural-cavity": {
+      "mode": "occupied-interface",
+      "member": "outputs/sections/cranial-dissection.json",
+      "intactTissueSection": "outputs/sections/cranial-intact.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#brainstem-cord-and-cerebral-occupancy-registered-tissue",
+      "qualifiedIntactTissueTriangles": 4802,
+      "genuineLumenTriangles": 4522,
+      "rawNativeLumenTriangles": 8900,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 4378,
+      "tissueTriangles": 3994,
+      "radialDepth": [
+        0,
+        0.7600676052817472
+      ],
+      "boundaryComparison": "Exact f32 emitted centroid in the same-coordinate original occupant and physical dissection contour. Existing clearance and raster fringes are excluded and separately measured.",
+      "sourceSha256": "962fbc29c803c340e7d7516ba2af5656b63a67f300c0ddc488bee2418c7305b3",
+      "intactTissueSourceSha256": "b6ed5a67e33d2e61ca7d81a45674f8b6268da205891c942d5a753ef60c922940",
+      "intactPrimarySha256": "a14ff0a4153a3d148abf175143063cd3c861f786b7e238925f14d83bdf8237d7",
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/occupied-interface-matrix.json",
+        "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+        "bytes": 27925
+      },
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/component-fit-diagnostic.json",
+        "sha256": "47327335b45c6df2cb3bfe506ce93d145212ac67832190a7df91c09d944a5c9b",
+        "bytes": 46516
+      },
+      "sameCoordinateInterfaceProof": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/occupied-interface-matrix.json",
+        "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+        "bytes": 27925
+      },
+      "trueRemovedOccupantCentroidCount": 4522,
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/occupied-interface-matrix.json",
+          "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+          "bytes": 27925
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/scene-component-replay.json",
+          "sha256": "f648a59749d97cc210ab545c8f8bc4802fdd6227655183a79bda3b809d9f5da2",
+          "bytes": 80646
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/component-fit-diagnostic.json",
+          "sha256": "47327335b45c6df2cb3bfe506ce93d145212ac67832190a7df91c09d944a5c9b",
+          "bytes": 46516
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/native-verification.json",
+          "sha256": "f6464304c4e6065b38002d40171e97b608ae8f4e33da25b18cb5d3d92ef59e45",
+          "bytes": 38289
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/ontology-readback.json",
+          "sha256": "fbe9e3605465a081475b7ade89c50323e492a443a60f7ef4eeadda4368df6a8a",
+          "bytes": 7096
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/preview-source.json",
+          "sha256": "e60bf2db2e1e19d4a4b60cca115ffff8530ae0b7142525b6475e0d93f68b1f85",
+          "bytes": 901
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/internal-views/registered-internal-anterior.png",
+          "sha256": "31abeaee5a3dbedc616d0dc88215e76bad20eb089e921f6ad039510c48c9730c",
+          "bytes": 48158
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/internal-views/registered-internal-three-quarter.png",
+          "sha256": "80a5ef970da3a45eda5859319ed70536dc15e56485292f62a2a0245b980499f5",
+          "bytes": 105721
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/native-world-cranial-clearance.json",
+          "sha256": "4ee2a135d97c13e2d7d7aeabd4dbe3c55c8a14798b450f6976a03feeb9ffe59f",
+          "bytes": 89974
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/model-validation.json",
+          "sha256": "0ac5e2aefe4d47350d67be1579eb0d3a729d2ed836e007c6a2018526f53aa6eb",
+          "bytes": 3950
+        }
+      ],
+      "counterparts": []
+    },
+    "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#female-thoracic-pleuropericardial-visceral-cavity": {
+      "mode": "occupied-interface",
+      "member": "outputs/sections/left-pleural-dissection.json",
+      "intactTissueSection": "outputs/sections/left-pleural-intact.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#left-pulmonary-occupancy-registered-tissue",
+      "qualifiedIntactTissueTriangles": 5788,
+      "genuineLumenTriangles": 5473,
+      "rawNativeLumenTriangles": 9292,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 3819,
+      "tissueTriangles": 3928,
+      "radialDepth": [
+        0,
+        0.7900883130014713
+      ],
+      "boundaryComparison": "Exact f32 emitted centroid in the same-coordinate original occupant and physical dissection contour. Existing clearance and raster fringes are excluded and separately measured.",
+      "sourceSha256": "d48bcdbfced91c86138704b4912b7bae58766a4413eea420f7a4c0121432782d",
+      "intactTissueSourceSha256": "8fe9f92842ec078e9b0e28064465cbb2f2b9a6101fd7561d7c14864829d3245f",
+      "intactPrimarySha256": "a14ff0a4153a3d148abf175143063cd3c861f786b7e238925f14d83bdf8237d7",
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/occupied-interface-matrix.json",
+        "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+        "bytes": 27925
+      },
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/component-fit-diagnostic.json",
+        "sha256": "47327335b45c6df2cb3bfe506ce93d145212ac67832190a7df91c09d944a5c9b",
+        "bytes": 46516
+      },
+      "sameCoordinateInterfaceProof": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/occupied-interface-matrix.json",
+        "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+        "bytes": 27925
+      },
+      "trueRemovedOccupantCentroidCount": 5473,
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/occupied-interface-matrix.json",
+          "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+          "bytes": 27925
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/scene-component-replay.json",
+          "sha256": "f648a59749d97cc210ab545c8f8bc4802fdd6227655183a79bda3b809d9f5da2",
+          "bytes": 80646
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/component-fit-diagnostic.json",
+          "sha256": "47327335b45c6df2cb3bfe506ce93d145212ac67832190a7df91c09d944a5c9b",
+          "bytes": 46516
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/native-verification.json",
+          "sha256": "f6464304c4e6065b38002d40171e97b608ae8f4e33da25b18cb5d3d92ef59e45",
+          "bytes": 38289
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/ontology-readback.json",
+          "sha256": "fbe9e3605465a081475b7ade89c50323e492a443a60f7ef4eeadda4368df6a8a",
+          "bytes": 7096
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/preview-source.json",
+          "sha256": "e60bf2db2e1e19d4a4b60cca115ffff8530ae0b7142525b6475e0d93f68b1f85",
+          "bytes": 901
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/internal-views/registered-internal-anterior.png",
+          "sha256": "31abeaee5a3dbedc616d0dc88215e76bad20eb089e921f6ad039510c48c9730c",
+          "bytes": 48158
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/internal-views/registered-internal-three-quarter.png",
+          "sha256": "80a5ef970da3a45eda5859319ed70536dc15e56485292f62a2a0245b980499f5",
+          "bytes": 105721
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/native-world-cranial-clearance.json",
+          "sha256": "4ee2a135d97c13e2d7d7aeabd4dbe3c55c8a14798b450f6976a03feeb9ffe59f",
+          "bytes": 89974
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/model-validation.json",
+          "sha256": "0ac5e2aefe4d47350d67be1579eb0d3a729d2ed836e007c6a2018526f53aa6eb",
+          "bytes": 3950
+        }
+      ],
+      "counterparts": [
+        {
+          "mode": "occupied-interface",
+          "member": "outputs/sections/right-pleural-dissection.json",
+          "intactTissueSection": "outputs/sections/right-pleural-intact.json",
+          "intactTissueIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#right-pulmonary-occupancy-registered-tissue",
+          "qualifiedIntactTissueTriangles": 5788,
+          "genuineLumenTriangles": 5473,
+          "rawNativeLumenTriangles": 9292,
+          "offTargetComponents": 0,
+          "excludedBoundaryTriangles": 3819,
+          "tissueTriangles": 3928,
+          "radialDepth": [
+            0,
+            0.7900885036195652
+          ],
+          "boundaryComparison": "Exact f32 emitted centroid in the same-coordinate original occupant and physical dissection contour. Existing clearance and raster fringes are excluded and separately measured.",
+          "sourceSha256": "f3435f7cbd8f810acb2e12467baf90a1ef870a0882d58a119b1ee3ca03de9a1f",
+          "intactTissueSourceSha256": "c32253c7885809e5e57b697cbd7a5bd07501575c8803ab3b2d7816bf506431dc",
+          "intactPrimarySha256": "a14ff0a4153a3d148abf175143063cd3c861f786b7e238925f14d83bdf8237d7",
+          "cutawayReceipt": {
+            "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/occupied-interface-matrix.json",
+            "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+            "bytes": 27925
+          },
+          "intactRegistrationEvidence": {
+            "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/component-fit-diagnostic.json",
+            "sha256": "47327335b45c6df2cb3bfe506ce93d145212ac67832190a7df91c09d944a5c9b",
+            "bytes": 46516
+          },
+          "sameCoordinateInterfaceProof": {
+            "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/occupied-interface-matrix.json",
+            "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+            "bytes": 27925
+          },
+          "trueRemovedOccupantCentroidCount": 5473
+        },
+        {
+          "mode": "occupied-interface",
+          "member": "outputs/sections/pericardial-dissection.json",
+          "intactTissueSection": "outputs/sections/pericardial-intact.json",
+          "intactTissueIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#cardiac-occupancy-registered-tissue",
+          "qualifiedIntactTissueTriangles": 5810,
+          "genuineLumenTriangles": 5507,
+          "rawNativeLumenTriangles": 8272,
+          "offTargetComponents": 0,
+          "excludedBoundaryTriangles": 2765,
+          "tissueTriangles": 4094,
+          "radialDepth": [
+            0,
+            0.9640503701676473
+          ],
+          "boundaryComparison": "Exact f32 emitted centroid in the same-coordinate original occupant and physical dissection contour. Existing clearance and raster fringes are excluded and separately measured.",
+          "sourceSha256": "633c60d626294f84a27c3759cb285dc96e89747f57cc97aad55f1eb74dfd0688",
+          "intactTissueSourceSha256": "2406e1c8d50fcd263c69b8d4729b90cbfd1b4aa8daf9781d4166e08f59f4d396",
+          "intactPrimarySha256": "a14ff0a4153a3d148abf175143063cd3c861f786b7e238925f14d83bdf8237d7",
+          "cutawayReceipt": {
+            "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/occupied-interface-matrix.json",
+            "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+            "bytes": 27925
+          },
+          "intactRegistrationEvidence": {
+            "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/component-fit-diagnostic.json",
+            "sha256": "47327335b45c6df2cb3bfe506ce93d145212ac67832190a7df91c09d944a5c9b",
+            "bytes": 46516
+          },
+          "sameCoordinateInterfaceProof": {
+            "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/occupied-interface-matrix.json",
+            "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+            "bytes": 27925
+          },
+          "trueRemovedOccupantCentroidCount": 5507
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#female-abdominopelvic-peritoneal-gynecoid-cavity": {
+      "mode": "occupied-interface",
+      "member": "outputs/sections/gynecoid-dissection.json",
+      "intactTissueSection": "outputs/sections/gynecoid-intact.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#uterine-occupancy-registered-tissue",
+      "qualifiedIntactTissueTriangles": 694,
+      "genuineLumenTriangles": 590,
+      "rawNativeLumenTriangles": 7980,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 7390,
+      "tissueTriangles": 3156,
+      "radialDepth": [
+        0,
+        0.4053515073140884
+      ],
+      "boundaryComparison": "Exact f32 emitted centroid in the same-coordinate original occupant and physical dissection contour. Existing clearance and raster fringes are excluded and separately measured.",
+      "sourceSha256": "9d8cc51c52c53633cd288519ff69f6191e1e6a756365584561065f118246fed2",
+      "intactTissueSourceSha256": "5af62a39b96ca5513816453a5caa38de0c9c0da55d9fbd5b54820b3b92eecc05",
+      "intactPrimarySha256": "a14ff0a4153a3d148abf175143063cd3c861f786b7e238925f14d83bdf8237d7",
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/occupied-interface-matrix.json",
+        "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+        "bytes": 27925
+      },
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/component-fit-diagnostic.json",
+        "sha256": "47327335b45c6df2cb3bfe506ce93d145212ac67832190a7df91c09d944a5c9b",
+        "bytes": 46516
+      },
+      "sameCoordinateInterfaceProof": {
+        "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/occupied-interface-matrix.json",
+        "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+        "bytes": 27925
+      },
+      "trueRemovedOccupantCentroidCount": 590,
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/occupied-interface-matrix.json",
+          "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+          "bytes": 27925
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/scene-component-replay.json",
+          "sha256": "f648a59749d97cc210ab545c8f8bc4802fdd6227655183a79bda3b809d9f5da2",
+          "bytes": 80646
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/component-fit-diagnostic.json",
+          "sha256": "47327335b45c6df2cb3bfe506ce93d145212ac67832190a7df91c09d944a5c9b",
+          "bytes": 46516
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/native-verification.json",
+          "sha256": "f6464304c4e6065b38002d40171e97b608ae8f4e33da25b18cb5d3d92ef59e45",
+          "bytes": 38289
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/ontology-readback.json",
+          "sha256": "fbe9e3605465a081475b7ade89c50323e492a443a60f7ef4eeadda4368df6a8a",
+          "bytes": 7096
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/preview-source.json",
+          "sha256": "e60bf2db2e1e19d4a4b60cca115ffff8530ae0b7142525b6475e0d93f68b1f85",
+          "bytes": 901
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/internal-views/registered-internal-anterior.png",
+          "sha256": "31abeaee5a3dbedc616d0dc88215e76bad20eb089e921f6ad039510c48c9730c",
+          "bytes": 48158
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/internal-views/registered-internal-three-quarter.png",
+          "sha256": "80a5ef970da3a45eda5859319ed70536dc15e56485292f62a2a0245b980499f5",
+          "bytes": 105721
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/native-world-cranial-clearance.json",
+          "sha256": "4ee2a135d97c13e2d7d7aeabd4dbe3c55c8a14798b450f6976a03feeb9ffe59f",
+          "bytes": 89974
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/model-validation.json",
+          "sha256": "0ac5e2aefe4d47350d67be1579eb0d3a729d2ed836e007c6a2018526f53aa6eb",
+          "bytes": 3950
+        }
+      ],
+      "counterparts": [
+        {
+          "mode": "occupied-interface",
+          "member": "outputs/sections/peritoneal-dissection.json",
+          "intactTissueSection": "outputs/sections/peritoneal-intact.json",
+          "intactTissueIri": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2:r2#abdominal-visceral-occupancy-registered-tissue",
+          "qualifiedIntactTissueTriangles": 3920,
+          "genuineLumenTriangles": 3740,
+          "rawNativeLumenTriangles": 7310,
+          "offTargetComponents": 0,
+          "excludedBoundaryTriangles": 3570,
+          "tissueTriangles": 3234,
+          "radialDepth": [
+            0,
+            0.7500599262238496
+          ],
+          "boundaryComparison": "Exact f32 emitted centroid in the same-coordinate original occupant and physical dissection contour. Existing clearance and raster fringes are excluded and separately measured.",
+          "sourceSha256": "84d26f072454a9e654d28ea45925dcfbd4642c39a93fac208765c9017886aef2",
+          "intactTissueSourceSha256": "0bc2b8d02a35a3e866965228e7c914267a66b88dcd5f6d659d9ef3e97851e998",
+          "intactPrimarySha256": "a14ff0a4153a3d148abf175143063cd3c861f786b7e238925f14d83bdf8237d7",
+          "cutawayReceipt": {
+            "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/occupied-interface-matrix.json",
+            "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+            "bytes": 27925
+          },
+          "intactRegistrationEvidence": {
+            "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/component-fit-diagnostic.json",
+            "sha256": "47327335b45c6df2cb3bfe506ce93d145212ac67832190a7df91c09d944a5c9b",
+            "bytes": 46516
+          },
+          "sameCoordinateInterfaceProof": {
+            "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/occupied-interface-matrix.json",
+            "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+            "bytes": 27925
+          },
+          "trueRemovedOccupantCentroidCount": 3740
+        }
+      ]
+    }
+  },
+  "planeReviews": {
+    "midsagittal-female-whole-body-visceral-axis": {
+      "member": "outputs/diagnostics/midsagittal-female-whole-body-visceral-axis.json",
+      "planeAbcd": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "reason": "Exact whole source morphological plane; separately registered occupancy and dissection comparisons supply scored sections."
+    },
+    "coronal-female-thoracoabdominopelvic-compartments": {
+      "member": "outputs/diagnostics/coronal-female-thoracoabdominopelvic-compartments.json",
+      "planeAbcd": [
+        0,
+        0,
+        1,
+        0.01363
+      ],
+      "reason": "Exact whole source morphological plane; separately registered occupancy and dissection comparisons supply scored sections."
+    },
+    "axial-female-thoracic-and-gynecoid-pelvic": {
+      "member": "outputs/diagnostics/axial-female-thoracic-and-gynecoid-pelvic.json",
+      "planeAbcd": [
+        0,
+        1,
+        0,
+        -0.91537
+      ],
+      "reason": "Exact whole source morphological plane; separately registered occupancy and dissection comparisons supply scored sections."
+    },
+    "axial-female-mid-thoracic-counterpart": {
+      "member": "outputs/diagnostics/axial-female-mid-thoracic-counterpart.json",
+      "planeAbcd": [
+        0,
+        1,
+        0,
+        -1.24817
+      ],
+      "reason": "Exact whole source morphological plane; separately registered occupancy and dissection comparisons supply scored sections."
+    }
+  },
+  "meshTriangleCount": 47442,
+  "assemblyReview": {
+    "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/scene-component-replay.json",
+    "sha256": "f648a59749d97cc210ab545c8f8bc4802fdd6227655183a79bda3b809d9f5da2",
+    "bytes": 80646
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.hmc",
+      "sha256": "a2aba7dfb0c717728cbd70a64ffbdb99e45d105431a088f0941fa88b84132243",
+      "bytes": 312492127
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.n3",
+      "sha256": "f19112c0020dd18cbfeed3e523dbc70d35fd7e0b227b477d98a99c11833f3d2e",
+      "bytes": 103125
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.q42",
+      "sha256": "af418ec39b5e866cc845e3e9ac64fef56a01f66de852b70f3e0d32ace3e192b8",
+      "bytes": 25463
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/authorship.n3",
+      "sha256": "c218ce84196a996de474618eb75ea69926ca9e77543ba7da48f9eb9992682393",
+      "bytes": 1552
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/element.n3",
+      "sha256": "f19112c0020dd18cbfeed3e523dbc70d35fd7e0b227b477d98a99c11833f3d2e",
+      "bytes": 103125
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/element.q42",
+      "sha256": "0db12e4ed5c8c280bd02967b017993d92f9f3b4d1f99fdd75e2906eb69d5c63d",
+      "bytes": 25463
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/element.shacl.ttl",
+      "sha256": "2889e63e88188da3ec7e9b878b04b38a600b43d2f5d6dda9036362fadde5d416",
+      "bytes": 604
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/element.shex",
+      "sha256": "98c5b0f960694a30b76046b3b5b3da9fa1e88a7a7c8928ceded00a9ab34bd42b",
+      "bytes": 218
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.10d",
+      "sha256": "a14ff0a4153a3d148abf175143063cd3c861f786b7e238925f14d83bdf8237d7",
+      "bytes": 836224
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.n3",
+      "sha256": "f19112c0020dd18cbfeed3e523dbc70d35fd7e0b227b477d98a99c11833f3d2e",
+      "bytes": 103125
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.q42",
+      "sha256": "af418ec39b5e866cc845e3e9ac64fef56a01f66de852b70f3e0d32ace3e192b8",
+      "bytes": 25463
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.sdfb",
+      "sha256": "cd053a9d9cd5735cdcebba720ec3ff223a5cd90943bbde38bb4e3da13ec7a238",
+      "bytes": 379072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/assembly.py",
+      "sha256": "8ab6c58897f1866c82426fc416e0af1f3133f500e59b3a49a244e4803d82a3ea",
+      "bytes": 9021
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/assembly.vibe",
+      "sha256": "9aa87a149fa8f00c0234376324250983dbe9ddd1ffc76ffb273b685e2f6ee98a",
+      "bytes": 37340
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/author.py",
+      "sha256": "9c096c843ae286a2e09c66680e5eb1e30dfed0ecf76861ae85bc107f72e44a72",
+      "bytes": 7077
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/bilateral-dorsal-and-plantar-foot-bones-derived.vibe",
+      "sha256": "969b6838e546d6c7300bddfa2d5414a2e185766d3fdc2057ad56e1d63c12b535",
+      "bytes": 9801671
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/brain-registered-derived.vibe",
+      "sha256": "76be409618df0e8c23e7a4f4aff15a89d247edf81fd4a7014dbd6666ee509165",
+      "bytes": 10440737
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/brain-vault-fitted-derived.vibe",
+      "sha256": "cabd254a716ad076fcab9bed02c369d700c06f95adfde8636b219051fb23beee",
+      "bytes": 10456968
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/components.py",
+      "sha256": "a13a91d804f4935a385f779b78f5162acee1f48ba9dfffc5466d6c6d327d45d5",
+      "bytes": 1063
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/cranial-bone-ethmoid-derived.vibe",
+      "sha256": "81bc323e32b3230cb3a1f52c8342859adca4b7ebf283ad44b6a4220838e46b6f",
+      "bytes": 2150492
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/cranial-bone-frontal-derived.vibe",
+      "sha256": "45fca5ced9f381805b56264c9e9df8c3bbf817ea1576086639eb370a02bb021f",
+      "bytes": 5855136
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/cranial-bone-left-parietal-derived.vibe",
+      "sha256": "acebb35cc607a5a0786c53ce7b22a3930a2cab05a31427dc54610e6903895b0b",
+      "bytes": 1601374
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/cranial-bone-left-temporal-derived.vibe",
+      "sha256": "46f4e49b691ffa5f428d4ddd124622c915ad5710ac101e104106e2258fd1cb77",
+      "bytes": 1361369
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/cranial-bone-occipital-derived.vibe",
+      "sha256": "c045b4638f3452fcbcdfb43207d299113fb20e8a7730185e474370b52052f137",
+      "bytes": 5568355
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/cranial-bone-right-parietal-derived.vibe",
+      "sha256": "24d136334645fdcf9d5808fed71c242a13bf4babd090af629d06ef7e2c9fe87a",
+      "bytes": 1646329
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/cranial-bone-right-temporal-derived.vibe",
+      "sha256": "98ea71f9ebc30ee4fa9d1e5b6a2dc248d06bd9eb44246fbdf2224db503b8bad1",
+      "bytes": 1394115
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/cranial-bone-sphenoid-derived.vibe",
+      "sha256": "ad5379e8deeb607842411a559756202d8e54a7d4b9ef500d6a490d569d561195",
+      "bytes": 3051420
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/cranial_audit.py",
+      "sha256": "c7f9921ff74827b136dcded506ff215bab2df306a70194917b7e40b7d2f41bbd",
+      "bytes": 1055
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/inventory.py",
+      "sha256": "c799f9459e077d1c9ba1806692eb2912150444456a65c583825ca42c7797db42",
+      "bytes": 2478
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/left-hand-bones-derived.vibe",
+      "sha256": "ea2df4ef8c0412e3b7f94122229784d4c8deacbbc9b1d027381a4e30d88c9d08",
+      "bytes": 4276371
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/left-lower-bones-derived.vibe",
+      "sha256": "458b750f392657b6687c244dd44f58767a42ab026e2792e8149c530839c0ab0b",
+      "bytes": 4775174
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/left-lower-registered-derived.vibe",
+      "sha256": "1a9c5755f2231be4d4c59cbf33dd04b60ac4a2ee48bfe48a826452e521fb344f",
+      "bytes": 4776377
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/left-lung-registered-derived.vibe",
+      "sha256": "edc03cb11fd795f0696651f1aebdaf9004917fc49d5ca18089f9f76232d58ccf",
+      "bytes": 9699373
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/occupied-cuts.vibe",
+      "sha256": "0b10ca3afbe4134bc3603e994c212d52bf9fccfb11ceeacba833c85a8a3a001c",
+      "bytes": 3383
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/package.py",
+      "sha256": "06ae90e3b0d0a227bea18e4811b0eb4cc0de40f4be998d2d58ed4bd5ed50e6f7",
+      "bytes": 19384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/paired.py",
+      "sha256": "7548f8003ead12968af20739a7ec2a2a14cab8c11907a360e2f6a7098393d2f3",
+      "bytes": 10135
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/registered-cranial.vibe",
+      "sha256": "eb9aad4531b70bae2b4bfae00e23264594409d228855e5a553c847cc413a710d",
+      "bytes": 48020
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/registered-gynecoid.vibe",
+      "sha256": "bd98cb31a8b101d306a261c9755e5c14586778f7effbf5239bbfac68eaa7a2a5",
+      "bytes": 29184
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/registered-left-pleural.vibe",
+      "sha256": "29b84dcd3b4d71e350dc225a568129376d6a819854d805255cc43d810ed720af",
+      "bytes": 47256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/registered-pericardial.vibe",
+      "sha256": "7993294ff0e3f36d2a5f432ab5002662874ebcea6539e5e62e7827d56778debc",
+      "bytes": 35617
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/registered-peritoneal.vibe",
+      "sha256": "29afb3bc2189bfcc4a65626ca140dab0c968ef7917edfac7b7b491c3d46a0d11",
+      "bytes": 50332
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/registered-right-pleural.vibe",
+      "sha256": "5cb20742832cb4d417ff85f63662c49dce55c11e70917d5986d27938372d0f7d",
+      "bytes": 48586
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/registration_check.py",
+      "sha256": "1213ce9fc93bd95095dd0e53f4abe15d850f17acf453a369f40657463ada84c0",
+      "bytes": 2284
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/replay.py",
+      "sha256": "f7728c980c3aa220a4aecfc1699b6aa5a7924455e374b4e013d066b3e262903e",
+      "bytes": 8572
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/right-forearm-derived.vibe",
+      "sha256": "1b81783e48e8d176709378cfae355749b956120bee92a935d5212ee336f72afd",
+      "bytes": 10402430
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/right-hand-bones-derived.vibe",
+      "sha256": "073f19e2b19755df627262315c52620b15b9241c8e16d4db1fa684b6e4d65a60",
+      "bytes": 4389650
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/right-lower-bones-derived.vibe",
+      "sha256": "fc648a97dcdc6f2bd8ca2a0bfc7e194688ec1e77814027834276a1e4e9e49250",
+      "bytes": 4898265
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/right-lower-registered-derived.vibe",
+      "sha256": "fdcea97a7bf37053ae3bccaddcc109d2bb9b6ee1e5a77e3e5948880434c505df",
+      "bytes": 4899416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/right-lung-registered-derived.vibe",
+      "sha256": "58f242ac23b6e95be75f079cd73dbe49d39ba4e40f91ed0d1745c6ac50589cc6",
+      "bytes": 11459131
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/sections.py",
+      "sha256": "95728e8bcfbf5f8cd3fbdc6eabd153cfbf3d8649605db7d9ee3e64473255eab2",
+      "bytes": 9441
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/shape.py",
+      "sha256": "65264aa401ab834dc75ab12782ae2d3ab020e2ca3fd8bb4a82f4e8b11c38d7de",
+      "bytes": 7106
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/spinal-cord-registered-derived.vibe",
+      "sha256": "f282f097dc873028b40b6151a0b96ae7a2d769768b24f81a20accd4f84822c14",
+      "bytes": 1831204
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authoring/whole-native.vibe",
+      "sha256": "bd02a7b8542868af6f46d6f91ad3804415e150732505a9a19c4197fa4fc8d0db",
+      "bytes": 12945396
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/authorship.n3",
+      "sha256": "c218ce84196a996de474618eb75ea69926ca9e77543ba7da48f9eb9992682393",
+      "bytes": 1552
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/diagnostics/axial-female-mid-thoracic-counterpart.json",
+      "sha256": "774e434c4b9683e582213c5ee9cb25ad2d92cfd5e8db502c67e3e1b0d2ad06a8",
+      "bytes": 1397
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/diagnostics/axial-female-thoracic-and-gynecoid-pelvic.json",
+      "sha256": "796491920132b95ebf16a5e859758718bb06ae641e1399d65460ce145aceeecd",
+      "bytes": 1397
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/diagnostics/coronal-female-thoracoabdominopelvic-compartments.json",
+      "sha256": "a6f685b33731108c1fa86c686dc6a18635998336599b26d9f8cc7254df94e62b",
+      "bytes": 1397
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/diagnostics/midsagittal-female-whole-body-visceral-axis.json",
+      "sha256": "679c576cb0d543935b823ccfb45ad946df37404092f4e9c190ee1ab72d95cc66",
+      "bytes": 1392
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/element.n3",
+      "sha256": "f19112c0020dd18cbfeed3e523dbc70d35fd7e0b227b477d98a99c11833f3d2e",
+      "bytes": 103125
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/element.q42",
+      "sha256": "0db12e4ed5c8c280bd02967b017993d92f9f3b4d1f99fdd75e2906eb69d5c63d",
+      "bytes": 25463
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/element.shacl.ttl",
+      "sha256": "2889e63e88188da3ec7e9b878b04b38a600b43d2f5d6dda9036362fadde5d416",
+      "bytes": 604
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/element.shex",
+      "sha256": "98c5b0f960694a30b76046b3b5b3da9fa1e88a7a7c8928ceded00a9ab34bd42b",
+      "bytes": 218
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/internal-views/registered-internal-anterior.png",
+      "sha256": "31abeaee5a3dbedc616d0dc88215e76bad20eb089e921f6ad039510c48c9730c",
+      "bytes": 48158
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/internal-views/registered-internal-three-quarter.png",
+      "sha256": "80a5ef970da3a45eda5859319ed70536dc15e56485292f62a2a0245b980499f5",
+      "bytes": 105721
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/ax-cervical.10d",
+      "sha256": "33081b7b503cc85087515398b4db24b97ae82b0cfb439c434e9b34d1ee3aaa23",
+      "bytes": 950976
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/ax-face.10d",
+      "sha256": "00b919f0d75327e58122bd37f30e4db274e5e1a4ad49d75dbb27c6f4b64aa99c",
+      "bytes": 683328
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/ax-lumbar.10d",
+      "sha256": "5dc62a1f8304b1bcb7f261f23b6e4513462420c5d0eebf970ebb6ccd22cf91a6",
+      "bytes": 905664
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/ax-pelvis-base.10d",
+      "sha256": "5903d04c860be5aac3526bbb52049fef52aaf3c258b958f3c9a775bc6fc6f8e3",
+      "bytes": 1373248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/ax-ribs.10d",
+      "sha256": "74b5750bed11f21a87e6e46a829aaa37d1aeec871698494f040f51b3e237ef17",
+      "bytes": 762560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/ax-thoracic.10d",
+      "sha256": "f57af398fc6d88ffe0bc24154b1bf57e6b21f63de22e7ffc57e8d2e90c603678",
+      "bytes": 2663680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/bilateral-dorsal-and-plantar-foot-bones.10d",
+      "sha256": "ba10b165e79c674f5350dab0a9e49d77d696041dd323f3713b45a28b0cf356d3",
+      "bytes": 235712
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/brain-vault-fitted.10d",
+      "sha256": "dfc60622bf10a8fb7859f5b1529595ff3cd3a2d7adf43283eed4a0c6b8620537",
+      "bytes": 243008
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/card-heart.10d",
+      "sha256": "eb6289dd9e08215a10b8553f67935f3c3267d95aaef9cc923f43c60da70ffd89",
+      "bytes": 603840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/cranial-bone-ethmoid.10d",
+      "sha256": "4d35d81b7544df8cfe4cea5fbb26ca207fbde85f222379350c01dd0585115aec",
+      "bytes": 52928
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/cranial-bone-frontal.10d",
+      "sha256": "6382612f1920a0fa8c1b7ab89144e402c3babe12dab99b8b2517f2e7b2f796a0",
+      "bytes": 140800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/cranial-bone-left-parietal.10d",
+      "sha256": "4b8c75dd81a240ad0914b34022f47a28c89b4232d9cc05f4b1d2a41ab01de1dd",
+      "bytes": 41408
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/cranial-bone-left-temporal.10d",
+      "sha256": "e3790701e4418be6613d47a80c72b60d6a557ddbb5909974d9d7924eff54c406",
+      "bytes": 39936
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/cranial-bone-occipital.10d",
+      "sha256": "3b7378feaeb875e17b7c91175dca710a259d5c2a730be187ae5c6a118c858b83",
+      "bytes": 136448
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/cranial-bone-right-parietal.10d",
+      "sha256": "6dca4b50967ef40e926e18b144c1b6befc1087fd50f8afab24d24b215dc76415",
+      "bytes": 41280
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/cranial-bone-right-temporal.10d",
+      "sha256": "9b85c86bdb5d4bd5d84099878bc54f8c0f08b9e78437b809b41b8c9d7085df43",
+      "bytes": 38784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/cranial-bone-sphenoid.10d",
+      "sha256": "4915e14d4b2a95eef2490ee88546c90aa77e3d07f8dc9e37c33758c24c300767",
+      "bytes": 79936
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/dig-intestine.10d",
+      "sha256": "fbc1c1e38df949d856fbf637e0bf46588b776efd72bc02dcdfc1b12e87018e6a",
+      "bytes": 808448
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/dig-liver-bile.10d",
+      "sha256": "eeb61bb98459bc42a08b32b0877fb6c3d25cf8387aa7e8c9b09d136d35dab028",
+      "bytes": 822592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/dig-pancreas.10d",
+      "sha256": "109aa58f9052a6bc6147802c69e0e6d390519e8e6862d30aae9dc2324055a44c",
+      "bytes": 495552
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/dig-stomach.10d",
+      "sha256": "fe8da0bb7b1a580178ce4fe436624d5903c5c4a6d1ad46c0b9997fd5970c9849",
+      "bytes": 442496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/left-biceps-femoris-long-head.10d",
+      "sha256": "530dd209aba9952204fe522051db9ef213335508c8a4f16be8107f4c1c820a58",
+      "bytes": 14464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/left-forearm-muscles.10d",
+      "sha256": "a9637010fc013a8ff23f404847f2e4e983a4d2b0df100be0869d37e32064b136",
+      "bytes": 92672
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/left-gluteus-maximus.10d",
+      "sha256": "3645efaa3d4bdbc4231afc1785d2dbc72ce4f8bf0562a21977795296b8d34d24",
+      "bytes": 14528
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/left-hand-bones.10d",
+      "sha256": "fec47d4af411cb896201ea2dde3ee9bb2ae327e330bf6a97a7dbc63ef37669a4",
+      "bytes": 104256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/left-hand.10d",
+      "sha256": "5b251209817e38b33f7a8667c35a3b7536ab977524d905b940e2b76ff42ce530",
+      "bytes": 155456
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/left-humeral-shaft.10d",
+      "sha256": "336e3f9797a8c9d6ab8c600622f30d7777b039bddecdb3141d63b52c9605849d",
+      "bytes": 32064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/left-lower-registered.10d",
+      "sha256": "e3df14f502b8644c77ff7d50e49e629ca704e31d4ef352cba75cbb2259f16549",
+      "bytes": 116864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/left-lung-registered.10d",
+      "sha256": "d00c39d159d4edde50888ee6f66f50fe03edd2356d0f7f815e19b625fd1bede6",
+      "bytes": 235072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/left-rectus-femoris.10d",
+      "sha256": "80da7a8759c0076848aceab4b2cade807ba80c1cfe0d470fd6137f7545488837",
+      "bytes": 17088
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/left-shoulder_arm.10d",
+      "sha256": "e128f34865dcee820405c6b29015a3b676dba1938aad9dfafe2b553efbf8211a",
+      "bytes": 63744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/left-soleus.10d",
+      "sha256": "08b072259eac4ce3a74a478ed8d62e422fcf1a852f69fdb2df096d772ecd80bc",
+      "bytes": 13952
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/left-tibialis-anterior.10d",
+      "sha256": "5b860a54f047e9d1ac486e129e07320a43c984440be863424b6076c7bdad3672",
+      "bytes": 18432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/limb-forearm-bones.10d",
+      "sha256": "d06c5f14b8ec0843b6d027dd86d402524ded254743f82e558b20f467971e40e7",
+      "bytes": 644160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/limb-shoulder-joints.10d",
+      "sha256": "c6811382974faa48c439c552ee18693190bd22a370688ff9fa98d95380149934",
+      "bytes": 746560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/musc-head-neck.10d",
+      "sha256": "70f097809c1307d4395bdc882af04ba221df580d98024817704def37e8503a05",
+      "bytes": 464128
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/musc-trunk.10d",
+      "sha256": "4aad50738792f9ee19ab503059ea46a168160d7873f67040043f09ee1f8772e7",
+      "bytes": 394624
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/repro-female.10d",
+      "sha256": "96d32fe4cf8b28ca3d666f948d1caa85d804277bd593cd966cb062da3a4158b1",
+      "bytes": 1190016
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/resp-airway.10d",
+      "sha256": "c112bd1ea5d51f4d7b62682827bb853a8ac7072a8e50705fb697becc2e9c5fba",
+      "bytes": 576512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/right-biceps-femoris-long-head.10d",
+      "sha256": "b63769c9806ec674f185edd6481b131f8d869a2e2d5124b7d5910f30fea90479",
+      "bytes": 14464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/right-forearm-muscles.10d",
+      "sha256": "d21f67ce9c73cad0d8efcc22feb9389fa94dff3826988c31459f9a0564635f67",
+      "bytes": 92416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/right-forearm.10d",
+      "sha256": "fc29eee9e82eaab96ddd14ff662c6708b9656c88fb4d1f759735bdb03947c355",
+      "bytes": 243200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/right-gluteus-maximus.10d",
+      "sha256": "569d56311642c82880d2325027c24fd39da45e09a1625a09a80e9d0d62cc28da",
+      "bytes": 14528
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/right-hand-bones.10d",
+      "sha256": "8be367a520013a18ecac1db2530e5620412f446b2f50947bfc30988ba7deea13",
+      "bytes": 104256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/right-hand.10d",
+      "sha256": "236021f794dee49c1088fe6b31f78a568048bbc5170015d67bf048727ed80a5a",
+      "bytes": 154880
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/right-humeral-shaft.10d",
+      "sha256": "80b8cd9546cf6d227a36082d0185ecf86195c87f69256f10fa4b9c383c67157c",
+      "bytes": 32064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/right-lower-registered.10d",
+      "sha256": "df313787dfa4cf798ce3c9057ad93bd30481455b78385f2e32a6fa6265fd9877",
+      "bytes": 116864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/right-lung-registered.10d",
+      "sha256": "f95168b789813cd9133f3e26f818d2935c6543ccb51be8081c45906b55584087",
+      "bytes": 268032
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/right-rectus-femoris.10d",
+      "sha256": "cc3627fe91ff99cd2ab845dd20699bfa605c45c19ac0f8913eea84a5554fcf7c",
+      "bytes": 17600
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/right-shoulder_arm.10d",
+      "sha256": "01dbd8ccc53edaf1072cf32168cbcda9408fd5b62e29f2f6430e3cf79a55318d",
+      "bytes": 63680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/right-soleus.10d",
+      "sha256": "afd4bb3827e53abe8efe3a996b4e83f45e8f04a105774909c4469a6b5f43d0a8",
+      "bytes": 13952
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/right-tibialis-anterior.10d",
+      "sha256": "6352660c870a0d6851ba7ce06df1aa6e901e89a35f36e81bc2c8cedb6159b503",
+      "bytes": 18432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/spinal-cord-registered.10d",
+      "sha256": "8b9aefea742e2b75a68c2f903d22ed1fd0b085dcfc303dae7c54697462e35577",
+      "bytes": 45312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/uro-kidney.10d",
+      "sha256": "68cd53d88f5c9430e3b324fe02b70eb5125bf84c6f3350bf90a6233f9035849e",
+      "bytes": 511680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/leaves/uro-lower.10d",
+      "sha256": "7560bacb4801804facde99b3d7d340886863abdc5a0908a8c1d3321388167bce",
+      "bytes": 377280
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/manifest.q42.yaml",
+      "sha256": "3bb5a58248025656e31f0a4db98684a278e9e7d783253715331e0db70bc5d9d2",
+      "bytes": 575
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/occupied-interface-matrix.json",
+      "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+      "bytes": 27925
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/ontology-readback.json",
+      "sha256": "fbe9e3605465a081475b7ade89c50323e492a443a60f7ef4eeadda4368df6a8a",
+      "bytes": 7096
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/partonomy-rules.n3",
+      "sha256": "56a741aac34f7b533059618dfd3a557b6be5fb189fd7ae2935e82f14e2d57e34",
+      "bytes": 262
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/cranial-dissection.10d",
+      "sha256": "962fbc29c803c340e7d7516ba2af5656b63a67f300c0ddc488bee2418c7305b3",
+      "bytes": 233728
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/cranial-dissection.sdfb",
+      "sha256": "1cff2d3c547a2c871bb66767b504315aef35b7ca4bd02371f294c9fe50fe7d63",
+      "bytes": 207424
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/cranial-intact.10d",
+      "sha256": "b6ed5a67e33d2e61ca7d81a45674f8b6268da205891c942d5a753ef60c922940",
+      "bytes": 244928
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/cranial-intact.sdfb",
+      "sha256": "9184adeb304f3dfa93f03a7cfa0c352b000b80411d99b603ece3ac819e95d260",
+      "bytes": 212032
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/cranial-occupant.10d",
+      "sha256": "b46e227b8bfa93ce107ca07ffb5859cf5252dd0ff37e68203c8cb08ef75407d6",
+      "bytes": 15872
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/gynecoid-dissection.10d",
+      "sha256": "9d8cc51c52c53633cd288519ff69f6191e1e6a756365584561065f118246fed2",
+      "bytes": 238144
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/gynecoid-dissection.sdfb",
+      "sha256": "7ded9cceed6cb579ed240387364bead8a4d95f87a56d8d8bc5ea2524ff46135b",
+      "bytes": 218944
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/gynecoid-intact.10d",
+      "sha256": "5af62a39b96ca5513816453a5caa38de0c9c0da55d9fbd5b54820b3b92eecc05",
+      "bytes": 245440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/gynecoid-intact.sdfb",
+      "sha256": "576d5c9bf26a3b58d4155b4445452474e5a6c485780ef662d21898f3273763f8",
+      "bytes": 221248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/gynecoid-occupant.10d",
+      "sha256": "46cc52d6cc3d47a9e8a9c2edafdadabd0a0bce8c2ffa2b5db2192c645b176c21",
+      "bytes": 17536
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/left-pleural-dissection.10d",
+      "sha256": "d48bcdbfced91c86138704b4912b7bae58766a4413eea420f7a4c0121432782d",
+      "bytes": 265216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/left-pleural-dissection.sdfb",
+      "sha256": "f9c4a06c83b26363184db0b92a13cfa4f43b94af273c2530df17319ca6ff0073",
+      "bytes": 237376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/left-pleural-intact.10d",
+      "sha256": "8fe9f92842ec078e9b0e28064465cbb2f2b9a6101fd7561d7c14864829d3245f",
+      "bytes": 271744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/left-pleural-intact.sdfb",
+      "sha256": "e423e53b6a12e52569b5bc47766a389bc53e80e2ce5ab9d331e3f2edd5db8e8c",
+      "bytes": 237376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/left-pleural-occupant.10d",
+      "sha256": "4ca3dbfd809446d868f10c0977305505cfdf7ad9650e592f5afa8fbe995b4031",
+      "bytes": 15808
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/pericardial-dissection.10d",
+      "sha256": "633c60d626294f84a27c3759cb285dc96e89747f57cc97aad55f1eb74dfd0688",
+      "bytes": 262016
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/pericardial-dissection.sdfb",
+      "sha256": "df7e6583c6c6244ebbd09f17917f777c4bdf6f21bd8ad77aa6d9392981dcde1c",
+      "bytes": 238528
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/pericardial-intact.10d",
+      "sha256": "2406e1c8d50fcd263c69b8d4729b90cbfd1b4aa8daf9781d4166e08f59f4d396",
+      "bytes": 266304
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/pericardial-intact.sdfb",
+      "sha256": "34c57323aba486b7a3a9e4d5887903fc1b8fab767f9f200c8d6fdad9b2348e73",
+      "bytes": 238528
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/pericardial-occupant.10d",
+      "sha256": "396ee34a95dff21e3496bfb9be565d326d948a7f895f1fe99148c41cf6731cc2",
+      "bytes": 13632
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/peritoneal-dissection.10d",
+      "sha256": "84d26f072454a9e654d28ea45925dcfbd4642c39a93fac208765c9017886aef2",
+      "bytes": 268928
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/peritoneal-dissection.sdfb",
+      "sha256": "12714de64514a84d1a49550c8408adb00e4040511a91d14e3f6b6d0d6d1e4767",
+      "bytes": 239680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/peritoneal-intact.10d",
+      "sha256": "0bc2b8d02a35a3e866965228e7c914267a66b88dcd5f6d659d9ef3e97851e998",
+      "bytes": 284672
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/peritoneal-intact.sdfb",
+      "sha256": "aa2126c02feb3261bbd4f62c69f6db7f0f21b644ffc37e546e5fd2a04b3d9774",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/peritoneal-occupant.10d",
+      "sha256": "8b1df3dfda733f631d652b65a73e958930091ed3b2873079fb82614e3646c150",
+      "bytes": 15808
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/right-pleural-dissection.10d",
+      "sha256": "f3435f7cbd8f810acb2e12467baf90a1ef870a0882d58a119b1ee3ca03de9a1f",
+      "bytes": 265216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/right-pleural-dissection.sdfb",
+      "sha256": "ab218e1dd088febd8f3df176b332a03a81c370dc45797f0d48bc5dd053c1c652",
+      "bytes": 237376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/right-pleural-intact.10d",
+      "sha256": "c32253c7885809e5e57b697cbd7a5bd07501575c8803ab3b2d7816bf506431dc",
+      "bytes": 271744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/right-pleural-intact.sdfb",
+      "sha256": "f6e90a2aa71f24e792701e38cd219b40704bc678bfffd8996cf29f7c48a426a0",
+      "bytes": 237376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/registered/right-pleural-occupant.10d",
+      "sha256": "777d9890c11fe586a55ded20ec8dbe41ace1dd331e83652f995e0a5b1316856c",
+      "bytes": 15808
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/scene-whole-body.10d",
+      "sha256": "860a2d9fb49354c91f1111bdbc8e1f540dc3ed915a7af1e39d170108fa424484",
+      "bytes": 75776
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/sections/cranial-dissection.json",
+      "sha256": "fcf3f84c8976b872dc2564d4c4b056aee8d9ab43a14964bbee376905c5a09dae",
+      "bytes": 1424
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/sections/cranial-intact.json",
+      "sha256": "be4af2d6bb987f3007d7661dc67e62812408f4b2e08833cc45aeaefc5d128c69",
+      "bytes": 1464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/sections/gynecoid-dissection.json",
+      "sha256": "5b2b36f8ffd840c7c1c9a7a73c0ab6501855363f7a0a8e789be218b728ed6d5f",
+      "bytes": 1428
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/sections/gynecoid-intact.json",
+      "sha256": "1a0cfd1886dca9c39841f31ba081c0cf4d0ae61ebd6f977daa3eef894e63316d",
+      "bytes": 1429
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/sections/left-pleural-dissection.json",
+      "sha256": "cef1de7e034476382ab47741faaee2a7a2a9711d68c6a6c64a1e1340eefb6e59",
+      "bytes": 1430
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/sections/left-pleural-intact.json",
+      "sha256": "764ceb691e3094f4434870b34b790bad93f308ae1e42cbc5ab715940cb32f231",
+      "bytes": 1444
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/sections/pericardial-dissection.json",
+      "sha256": "fc1a66e6b3ee97b9f507ad86fc561ae9894a0a23fb3672d1bddcd3fc57491291",
+      "bytes": 1430
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/sections/pericardial-intact.json",
+      "sha256": "61d1a2a1a8d83eda82b00616e167d651ffaaebe31d728bbba38095301cda8c41",
+      "bytes": 1429
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/sections/peritoneal-dissection.json",
+      "sha256": "b99a97d077fddbaddc42ffdd74134eed1b3e38d3914240dc2b170f6c335dd3f3",
+      "bytes": 1428
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/sections/peritoneal-intact.json",
+      "sha256": "361d6f2bded158598624c7a3f701d23e89526c073b9bf6da9d80ed820c51a67e",
+      "bytes": 1451
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/sections/right-pleural-dissection.json",
+      "sha256": "68b4f8b55fc36bc8e0142491e02c3e04ad435a806058184f0694078b51fb31de",
+      "bytes": 1430
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/sections/right-pleural-intact.json",
+      "sha256": "ec10e34c2f1913d9868cc54b69996eb0093dfdb52c98db8f0ac949141004f597",
+      "bytes": 1446
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/semantic-parity.json",
+      "sha256": "f5daafb7e1d1097b49dad13c3600c41c4518f13c61751c8386de8c7b72eeaacb",
+      "bytes": 9199
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/species.md",
+      "sha256": "080b6629f7b617d7cda3689c6dbd3a444d01a60edbbb84e6a93fceac08dc80f0",
+      "bytes": 1001
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/admitted-component-inventory.json",
+      "sha256": "e957e36b8f05fdc2f9136cb6e81bb620db2ef0f9ae846d535bb204038213829f",
+      "bytes": 123197
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/bilateral-dorsal-and-plantar-foot-bones-native-derivation.json",
+      "sha256": "603d13236d07f894f1d909bd6ea2b7035f00407924a5584463b92f1eaee189b0",
+      "bytes": 2473
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/brain-registered-native-derivation.json",
+      "sha256": "bfb3e6c6da9f005a70656ca142039fe4cd11d3637191f5ba6ce33b13297eff65",
+      "bytes": 1457
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/brain-vault-fitted-native-derivation.json",
+      "sha256": "b0e0dc123741666f07eff7c17666dc932705b090211248d58b1df15d41206d4c",
+      "bytes": 1463
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/component-fit-diagnostic.json",
+      "sha256": "47327335b45c6df2cb3bfe506ce93d145212ac67832190a7df91c09d944a5c9b",
+      "bytes": 46516
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/cranial-bone-ethmoid-native-derivation.json",
+      "sha256": "9f87915340fa141db609d50ab26821095b4931a420aa1c89f295fb1900b0f8e5",
+      "bytes": 1333
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/cranial-bone-frontal-native-derivation.json",
+      "sha256": "d491b63beacf0d7e74f169b35b7152e1e8f1628bc7e3edb6c81e2cfffdc36808",
+      "bytes": 1336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/cranial-bone-left-parietal-native-derivation.json",
+      "sha256": "ffca0d968446660b3ef9d7ab7459ca91e9bdcdc17fdb0ff517729bbb08298963",
+      "bytes": 1349
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/cranial-bone-left-temporal-native-derivation.json",
+      "sha256": "1ef4aeb08d5092a0bc4d55c240870155fcc772e3665682d256750491cec0ee56",
+      "bytes": 1353
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/cranial-bone-occipital-native-derivation.json",
+      "sha256": "9a9aa140d7282d61993e0c658fbda4c13b433907b161a71c394a6e34b84d0ece",
+      "bytes": 1338
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/cranial-bone-right-parietal-native-derivation.json",
+      "sha256": "5643a794b3485c182739d1ea2f861914d44535a34fa3d05d2f4657f77313967b",
+      "bytes": 1354
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/cranial-bone-right-temporal-native-derivation.json",
+      "sha256": "998124ddf2180281e5ed42647d4285e199529f9c3cea4814fc384a4907f8a04d",
+      "bytes": 1359
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/cranial-bone-sphenoid-native-derivation.json",
+      "sha256": "4da7b6f741bd8185b3e4cdcee575fe43a457c7bd0a8f8a79691116228a227f46",
+      "bytes": 1324
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/cranial-contact-native.json",
+      "sha256": "654cb5eaff9221f27619e3a41032d9252fb9cf113e987bdb8afdddf223be605e",
+      "bytes": 3769
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/left-hand-bones-native-derivation.json",
+      "sha256": "87463a3133c3d68e5478243274d3fc287d47a9ad9f6431c1b3d17e783279f31f",
+      "bytes": 1322
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/left-lower-bones-native-derivation.json",
+      "sha256": "cfce1a19459825ae49920786353b22aa31e4b0130d2bad86d514d3fdb0ccaf53",
+      "bytes": 1465
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/left-lower-registered-native-derivation.json",
+      "sha256": "d6cf2ba205ec776bf5ea52d4254e6d1e4bb802b2ae60fa15de9ab8128cbdf73e",
+      "bytes": 1482
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/left-lung-registered-native-derivation.json",
+      "sha256": "27fb1a28fc205dd5c27212267cb5e7976614bbdb940f11b2879ac66caec71deb",
+      "bytes": 1542
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/registration.json",
+      "sha256": "04321bbaffa5da3ffe5feed4970ade15b16dd5fbcfc33f286c0a83c7fd9fdecd",
+      "bytes": 96488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/right-forearm-native-derivation.json",
+      "sha256": "ca9ed7a8df9a45f343a4e2ee3d40fc7ab4dfd44c440f4c192efb05058f8ef56a",
+      "bytes": 1461
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/right-hand-bones-native-derivation.json",
+      "sha256": "dface725601f8348ebb69f7465dc355d9a7242dd65377b0725e3d6997b6cf171",
+      "bytes": 1328
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/right-lower-bones-native-derivation.json",
+      "sha256": "034dad7941a3d752a8eceb6dc899d667ee2a21a039b8fa20036bbcc03bb10443",
+      "bytes": 1469
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/right-lower-registered-native-derivation.json",
+      "sha256": "5fee9a01a57fbeeae8619e4db29c73f09db690146607bc47092a157949418bfc",
+      "bytes": 1486
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/right-lung-registered-native-derivation.json",
+      "sha256": "25c4cdf4455d8384b39169ebb6d1168172dc10778a0a7fe5b8269efb29e6b398",
+      "bytes": 1547
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/scene-component-replay.json",
+      "sha256": "f648a59749d97cc210ab545c8f8bc4802fdd6227655183a79bda3b809d9f5da2",
+      "bytes": 80646
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/spinal-cord-registered-native-derivation.json",
+      "sha256": "8b1836ea050120d9d285e96b4a3ef8bee06ca567ec3dd4fb0e853608ed521cc5",
+      "bytes": 1600
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/whole-intersections.json",
+      "sha256": "4f57e0443e4d5207079eceed62859ced41944e0a167b8c76c12174e9f9f0882a",
+      "bytes": 275
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/verification/whole-topology.json",
+      "sha256": "25323156aba5245364f5878f4f6bbe08ddf7ea9a170250fabbfb41f26742a8bb",
+      "bytes": 1820
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/export/whole-section-source.10d",
+      "sha256": "6c9e624e5a783d12428354fc5ba60fa99b804673885e536f2ff0d69d8d5c794e",
+      "bytes": 818496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/manifest.q42.yaml",
+      "sha256": "3bb5a58248025656e31f0a4db98684a278e9e7d783253715331e0db70bc5d9d2",
+      "bytes": 575
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/model-validation.json",
+      "sha256": "0ac5e2aefe4d47350d67be1579eb0d3a729d2ed836e007c6a2018526f53aa6eb",
+      "bytes": 3950
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/native-verification.json",
+      "sha256": "f6464304c4e6065b38002d40171e97b608ae8f4e33da25b18cb5d3d92ef59e45",
+      "bytes": 38289
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/occupied-interface-matrix.json",
+      "sha256": "25c01f28342effae26f7ca3ec89b76abf77b77b7a8f8296ac9f67fcd280c7023",
+      "bytes": 27925
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/ontology-readback.json",
+      "sha256": "fbe9e3605465a081475b7ade89c50323e492a443a60f7ef4eeadda4368df6a8a",
+      "bytes": 7096
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/partonomy-rules.n3",
+      "sha256": "56a741aac34f7b533059618dfd3a557b6be5fb189fd7ae2935e82f14e2d57e34",
+      "bytes": 262
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/preview/front-view-assumed.png",
+      "sha256": "9a6b4cf211c02ffa9f78f69a5b738c0f659cf05dfaa38602f5fec3437fe3495d",
+      "bytes": 329057
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/preview/index.html",
+      "sha256": "76448f1e66547f36e28458633b63bab2194045b96b4d40a3b8f4d91dda226c4f",
+      "bytes": 1216089
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/preview/review-receipt.json",
+      "sha256": "ff81f587f9aac99a4c2df7656327123481b058cc252793f01554cdb81d797a89",
+      "bytes": 3860
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/preview/side-view-assumed.png",
+      "sha256": "038edbd903250fc321ae1e066361605d273a565336a5eacf9d742d2c30c5cbcd",
+      "bytes": 233841
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/preview/three-quarter-view-assumed.png",
+      "sha256": "119ebb43a82877cdd358967896be744a365944483ddbacb4711415f637728204",
+      "bytes": 331881
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/preview-source.json",
+      "sha256": "e60bf2db2e1e19d4a4b60cca115ffff8530ae0b7142525b6475e0d93f68b1f85",
+      "bytes": 901
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/preview.log",
+      "sha256": "57607972fc62d28750f13f414b956a57ba53a3e09ba7687323b5e3de6e21996a",
+      "bytes": 139
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/produce.log",
+      "sha256": "3dc28f2221d84b20d4d846a19aef3bb36bf96b4a28570c4d9c883af91d5be205",
+      "bytes": 482
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/reopen.log",
+      "sha256": "d1166488857ecb4f362c5e67d96da014e6a6175008b22ba31a70b782d84498c8",
+      "bytes": 496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/semantic-parity.json",
+      "sha256": "f5daafb7e1d1097b49dad13c3600c41c4518f13c61751c8386de8c7b72eeaacb",
+      "bytes": 9199
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/source.vibe",
+      "sha256": "5adae10c4ff5045b4386ca833dde0d39e9ff1c1f5a36576de28fded6f2798537",
+      "bytes": 14731
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/species.md",
+      "sha256": "080b6629f7b617d7cda3689c6dbd3a444d01a60edbbb84e6a93fceac08dc80f0",
+      "bytes": 1001
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/strict/adult-female-registered-whole-body-somatic-skeletal-muscular-cardiopulmonary-abdominopelvic-and-craniospinal-continuity-assembly-skl2.hmc",
+      "sha256": "a2aba7dfb0c717728cbd70a64ffbdb99e45d105431a088f0941fa88b84132243",
+      "bytes": 312492127
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/canonical-occupied/verify.log",
+      "sha256": "9fdf18f3c29eccadf3e68281134ea1b6bbc0d4145b236fa978816b2ccbdd6435",
+      "bytes": 31750
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/integrated-h/native-world-cranial-clearance.json",
+      "sha256": "4ee2a135d97c13e2d7d7aeabd4dbe3c55c8a14798b450f6976a03feeb9ffe59f",
+      "bytes": 89974
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave80/adult-female-integrated-body-r2/selection.json",
+      "sha256": "caef207e91ca0c9bcca7f746b7069c9dddf4f6d176c685b1839ae4c87e20c1b6",
+      "bytes": 7303
+    }
+  ]
+}
