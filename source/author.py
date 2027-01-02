@@ -23,7 +23,11 @@ RUN=ROOT/os.environ.get('W80_RUN','integrated-a')
 N.SLUG=SLUG
 
 def header():
-    return [f'// {RIGHTS}\n// CC BY-NC-ND 4.0 {LICENSE}','requires [capability("capability.invoke")];']
+    return [
+        f'// {RIGHTS}\n// CC BY-NC-ND 4.0 {LICENSE}',
+        'import "vibe:0.1/math" as math;',
+        'requires [capability("capability.invoke")];',
+    ]
 
 def word_rows():
     rows=[(ASSET,None,None,0.)]
@@ -57,20 +61,17 @@ def join(rows,key,parts):
     rows.append(N.invoke(key,'manifold.sweep_assembly_profile','{title:"Adult female somatic and visceral preparation",parts:['+','.join(specs)+']}'))
 
 def exterior(rows):
-    tris=shape.outer_triangles()
-    panels=[]
-    for i,ofs in enumerate(range(0,len(tris),720)):
-        a,b=[],[]
-        for x,y,z in tris[ofs:ofs+720]:
-            a.extend([x,x,z,x,x])
-            b.extend([x,y,z,x,x])
-        tag=f'panel{i}'
-        rows.append(loft(tag,[a,b],False))
-        rows.append(N.invoke(tag+'w','manifold.realize_instances',f'{{instances:{{prototype:{tag},points:[[0,0,0]]}}}}'))
-        panels.append((f'cutaneous-panel-{i}',tag+'w',[.79,.68,.62,1]))
-    join(rows,'panels',panels)
-    rows.append(N.invoke('skin','manifold.realize_instances','{instances:{prototype:panels.mesh,points:[[0,0,0]]}}'))
-    return len(tris)
+    components = shape.somatic_exterior_components(48, 32)
+    panels = []
+    ring_total = 0
+    for name, rings in components:
+        tag = name.replace('-', '_')
+        rows.append(loft(tag, rings, True))
+        panels.append((name, tag, [.79, .68, .62, 1]))
+        ring_total += len(rings)
+    join(rows, 'panels', panels)
+    rows.append(N.invoke('skin', 'manifold.realize_instances', '{instances:{prototype:panels.mesh,points:[[0,0,0]]}}'))
+    return ring_total
 
 def shapes_for_occupants():
     cores=shape.negative_profiles()
